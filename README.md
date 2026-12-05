@@ -4,7 +4,7 @@ An interactive Tableau dashboard that shows where employee attrition is concentr
 
 **[View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/savi.alwis/viz/EmployeeAttritionAnalysis_17964340572740/EmployeeAttritionAnalysis)**
 
-[![Dashboard preview](images/dashboard_preview.png)](ADD-YOUR-TABLEAU-PUBLIC-LINK)
+[![Dashboard preview](dashboard_preview.png)](ADD-YOUR-TABLEAU-PUBLIC-LINK)
 
 ## Problem
 
